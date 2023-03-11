@@ -1,4 +1,4 @@
-## Scripts used regularly
+## Scripts used regularly:
 
 ### Azure AD Delta sync:
 ```powershell
